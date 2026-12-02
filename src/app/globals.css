@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-cream: #fff5e4;
+  --color-biscuit: #f0dcc0;
+  --color-cocoa: #4a2c17;
+  --font-sans: var(--font-baloo), ui-rounded, system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(70rem 34rem at 50% -8rem, #ffdfa8, transparent), var(--color-cream);
+  background-repeat: no-repeat;
+  background-color: var(--color-cream);
+  color: var(--color-cocoa);
+}
+
+/* Shows the "how to go back" hint once, then gets out of the cat's way. */
+@keyframes hint {
+  0%,
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
